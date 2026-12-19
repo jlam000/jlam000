@@ -1,15 +1,16 @@
 ### Dr. Tsz Leung Lam
 **Independent Derivatives Researcher · Hong Kong**  
-*FICC & Crypto Market Microstructure · Basis Trading · Funding & Volatility Dynamics*
+*FICC & Crypto Market Microstructure · Basis Trading · Digital Options & Skew*
 
 ---
 
 #### Working Papers & Replication Packages
 | Title | Venue | Code & Data | Key Empirical Finding |
 |---|---|---|---|
+| **Do Prediction Markets Price Digital Options Efficiently? Evidence from Polymarket, Deribit, and CME Fed Funds Futures** | SSRN Working Paper (Dec 2026) | [`polymarket-digital-options`](https://github.com/jlam000/polymarket-digital-options) | Breeden-Litzenberger skew adjustment halves error (0.575% MAE); significant favourite-longshot bias (+0.49% / -0.52%, $p < 0.0001$); Jan 2027 FOMC tracks CME `ZQ` at $r = 0.9403$. |
 | **Funding-Rate Dispersion and Basis Dynamics Across Centralised and On-Chain Perpetual Futures: Evidence from Solana** | SSRN Working Paper (Dec 2026) | [`solana-perp-funding-econometrics`](https://github.com/jlam000/solana-perp-funding-econometrics) | Drift–CEX funding spread mean-reverts with a 7.4h half-life around a +6.77% p.a. premium; CEX dispersion (4.93% p.a.) decays too fast to clear two-leg taker fees. |
 
 ---
 
 #### Core Research Stack
-`Python` · `pandas` · `statsmodels` · `scipy` · `pytest` · CEX & On-Chain REST/RPC Data Engineering
+`Python` · `pandas` · `statsmodels` · `scipy` · `pytest` · Option Skew & CEX/On-Chain Data Plumbing
